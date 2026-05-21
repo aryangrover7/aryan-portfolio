@@ -94,10 +94,16 @@ export default function Home() {
             </a>
 
             <button
-              onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+              onClick={() =>
+                setTheme(resolvedTheme === "dark" ? "light" : "dark")
+              }
               className="rounded-full border border-white/10 p-2 hover:bg-purple-600/20 transition"
             >
-              {resolvedTheme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
+              {resolvedTheme === "dark" ? (
+                <Sun size={18} />
+              ) : (
+                <Moon size={18} />
+              )}
             </button>
           </div>
         </div>
@@ -133,11 +139,12 @@ export default function Home() {
 
             <a
               href="/resume.pdf"
-              download
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 rounded-full border border-neutral-300 dark:border-neutral-700 px-6 py-3 transition hover:border-purple-500"
             >
               <Download size={18} />
-              Download Resume
+              View Resume
             </a>
           </div>
 
