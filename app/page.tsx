@@ -9,39 +9,46 @@ import { useEffect, useState } from "react";
 
 const projects = [
   {
+    title: "SQL Data Warehouse — SQL Server, T-SQL, ETL, Dimensional Modelling ",
+    description:
+      "Built an end-to-end data warehouse using Bronze–Silver–Gold architecture with ETL pipelines, data transformation, quality testing, and analytical reporting.",
+    tech: ["SQL Server", "T-SQL", "ETL", "Data Warehousing", "Dimensional Modelling"],
+    link: "https://github.com/aryangrover7/sql-data-warehouse-project",
+  },
+  {
     title: "AQI Prediction using ML & DL",
     description:
       "Predicted PM2.5 levels across Indian metro cities using Machine Learning, Deep Learning, and ensemble models.",
     tech: ["Python", "LSTM", "Scikit-learn", "Pandas"],
-    link: "https://github.com/aryangrover7",
+    link: "https://github.com/aryangrover7/AQI-Prediction",
   },
   {
     title: "CityLife Insurance Dashboard",
     description:
       "Power BI dashboard for regional insurance sales analytics and advisor insights.",
     tech: ["Power BI", "DAX", "Analytics"],
-    link: "https://github.com/aryangrover7",
+    link: "https://github.com/aryangrover7/CityLife_Dashboard",
   },
   {
     title: "Wealth Compass Dashboard",
     description:
       "Personal finance dashboard tracking spending, balances, and monthly trends.",
     tech: ["Power BI", "Finance", "Visualization"],
-    link: "https://github.com/aryangrover7",
+    link: "https://github.com/aryangrover7/Wealth_Dashboard",
   },
   {
     title: "LLM Document QA System",
     description:
       "PDF question-answering system using embeddings and vector search.",
     tech: ["Python", "FAISS", "Streamlit"],
-    link: "https://github.com/aryangrover7",
+    link: "https://github.com/aryangrover7/LLM-Based-Document-Text-Summarization-System",
   },
   {
     title: "Web Scraping & Data Extraction",
     description:
       "Automated extraction and cleaning of structured data from public websites.",
     tech: ["Python", "BeautifulSoup", "Pandas"],
-    link: "https://github.com/aryangrover7",
+    link: "https://github.com/aryangrover7/Web-Scraping-and-Structured-Data-Extraction-using-Python",
   },
 ];
 
