@@ -55,15 +55,21 @@ const projects = [
 const skills = [
   "Python",
   "SQL",
+  "Excel",
   "Power BI",
   "Pandas",
   "NumPy",
-  "Streamlit",
-  "FAISS",
-  "Machine Learning",
-  "LSTM",
+  "Matplotlib",
+  "HTML/CSS",
+  "JavaScript",
   "Git & GitHub",
   "API Integration",
+  "Prompt Engineering",
+  "Basic Chatbot Development",
+  "FAISS",
+  "Streamlit",
+  "Machine Learning",
+  "Supervised Learning",
 ];
 
 export default function Home() {
